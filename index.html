@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manasvi S Koangutti — Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Portfolio of Manasvi Koangutti — front-end developer.">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#">Manasvi S Koangutti</a>
+            <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="hamburger" aria-hidden="true"></span>
+            </button>
+            <nav id="main-nav" class="nav" aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <h1>Hi, Im Manasvi</h1>
+                    <p class="lead">I build accessible, responsive web interfaces.</p>
+                    <p class="cta-row"><a class="btn" href="#projects">View Projects</a> <a class="btn ghost" href="#contact">Contact Me</a></p>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <img src="assets/hero.svg" alt="Illustration: person coding on a laptop with abstract shapes" />
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects container">
+            <h2>Selected Projects</h2>
+            <div class="grid">
+                <article class="card">
+                    <img class="project-thumb" src="assets/project1.svg" alt="Screenshot: Project One"/>
+                    <h3>Project One</h3>
+                    <p>Responsive landing page with accessibility-first markup and performance optimizations.</p>
+                    <p class="card-links"><a class="link" href="#">Live</a> · <a class="link" href="#">Code</a></p>
+                </article>
+                <article class="card">
+                    <img class="project-thumb" src="assets/project2.svg" alt="Screenshot: Project Two"/>
+                    <h3>Project Two</h3>
+                    <p>Component library built with reusable CSS and small JS utilities.</p>
+                    <p class="card-links"><a class="link" href="#">Live</a> · <a class="link" href="#">Code</a></p>
+                </article>
+                <article class="card">
+                    <img class="project-thumb" src="assets/project3.svg" alt="Screenshot: Project Three"/>
+                    <h3>Project Three</h3>
+                    <p>Interactive data visualization using accessible semantics and keyboard controls.</p>
+                    <p class="card-links"><a class="link" href="#">Live</a> · <a class="link" href="#">Code</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about container">
+            <h2>About</h2>
+            <p>Im a front-end developer who focuses on clean UI, accessibility, and performance. I enjoy turning design ideas into fast, maintainable code.</p>
+        </section>
+
+        <section id="skills" class="skills container">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>HTML &amp; CSS</li>
+                <li>JavaScript (ES6+)</li>
+                <li>React</li>
+                <li>Responsive Design</li>
+                <li>Accessibility (a11y)</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="contact container">
+            <h2>Contact</h2>
+            <p>If you'd like to work together, email me at <a href="mailto:you@example.com">you@example.com</a>.</p>
+            <form class="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain">
+                <label>
+                    Name
+                    <input type="text" name="name" required>
+                </label>
+                <label>
+                    Message
+                    <textarea name="message" rows="4" required></textarea>
+                </label>
+                <button class="btn" type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <small>© 2025 Manasvi Koangutti — Built with HTML &amp; CSS</small>
+        </div>
+    </footer>
+        <script src="script.js" defer></script>
+</body>
+</html>
